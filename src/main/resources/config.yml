@@ -1,0 +1,50 @@
+prizes:
+  c5:
+    name: <gray>5 Кристаллов ❖
+    weight: 30.0
+    command: eco crystals give %player% 5
+  c20:
+    name: <green>20 Кристаллов ❖
+    weight: 22.0
+    command: eco crystals give %player% 20
+  c40:
+    name: <green>40 Кристаллов ❖
+    weight: 15.0
+    command: eco crystals give %player% 40
+  c50:
+    name: <aqua>50 Кристаллов ❖
+    weight: 10.0
+    command: eco crystals give %player% 50
+  c55:
+    name: <aqua>55 Кристаллов ❖
+    weight: 8.0
+    command: eco crystals give %player% 55
+  c100:
+    name: <blue>100 Кристаллов ❖
+    weight: 6.0
+    command: eco crystals give %player% 100
+  c150:
+    name: <gold>150 Кристаллов ❖
+    weight: 4.0
+    command: eco crystals give %player% 150
+  c200:
+    name: <yellow>200 Кристаллов ❖
+    weight: 2.5
+    command: eco crystals give %player% 200
+  c300:
+    name: <light_purple>300 Кристаллов ❖
+    weight: 1.5
+    command: eco crystals give %player% 300
+  c500:
+    name: <dark_purple>500 Кристаллов ❖
+    weight: 0.7
+    command: eco crystals give %player% 500
+  c1000:
+    name: <red>1000 Кристаллов ❖
+    weight: 0.3
+    command: eco crystals give %player% 1000
+block:
+  world: ""
+  x: 0
+  y: 0
+  z: 0
