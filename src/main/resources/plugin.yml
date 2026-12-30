@@ -1,1 +1,9 @@
+name: CrystalCases
+version: 1.0
+main: ru.vanillahunt.crystalcases.CrystalCases
+api-version: '1.21'
+commands:
+  ccase:
+    description: Управление кейсами с Кристаллами
+    aliases: [crystalcase, cc]
 
